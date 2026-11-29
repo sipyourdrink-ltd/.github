@@ -1,10 +1,10 @@
 name: Refresh badge values
 
-# Hard-codes live numbers (PyPI version, GitHub stars) directly
-# into profile/README.md so the badges render as shields.io STATIC URLs — no
-# upstream fetch happens at render time, so the org page never shows
-# "rate limited by upstream service" again. Cron pulls fresh values once a
-# day; commits only if a value actually changed.
+# Hard-codes live numbers (PyPI version) directly into profile/README.md
+# so the badges render as shields.io STATIC URLs — no upstream fetch happens
+# at render time, so the org page never shows "rate limited by upstream
+# service" again. Cron pulls fresh values once a day; commits only if the
+# value actually changed.
 
 on:
   schedule:
@@ -28,14 +28,6 @@ jobs:
         id: fetch
         run: |
           set -euo pipefail
-          fmt() {
-            local n=$1
-            if   [ "$n" -ge 1000000 ]; then awk -v n="$n" 'BEGIN{printf "%.1fM", n/1000000}'
-            elif [ "$n" -ge 10000   ]; then awk -v n="$n" 'BEGIN{printf "%.0fk",  n/1000}'
-            elif [ "$n" -ge 1000    ]; then awk -v n="$n" 'BEGIN{printf "%.1fk",  n/1000}'
-            else echo "$n"
-            fi
-          }
           # Retry with backoff (curl honours Retry-After) and send an
           # identifying User-Agent.
           get() {
@@ -43,23 +35,18 @@ jobs:
               -A "sipyourdrink-ltd/.github badge-refresh" "$@"
           }
           VER=$(get https://pypi.org/pypi/bernstein/json | jq -er '.info.version')
-          STARS_RAW=$(get -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" https://api.github.com/repos/sipyourdrink-ltd/bernstein | jq -er '.stargazers_count')
-          STARS=$(fmt "$STARS_RAW")
-          echo "ver=$VER"     >> "$GITHUB_OUTPUT"
-          echo "stars=$STARS" >> "$GITHUB_OUTPUT"
-          echo "Fetched: pypi=$VER, stars=$STARS_RAW ($STARS)"
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+          echo "Fetched: pypi=$VER"
 
       - name: Rewrite README badge values
         env:
           VER: ${{ steps.fetch.outputs.ver }}
-          STARS: ${{ steps.fetch.outputs.stars }}
         run: |
           set -euo pipefail
-          # Each sed targets only the value segment between the dashes in
-          # `img.shields.io/badge/<label>-<value>-<color>` so we don't touch
-          # colors or labels accidentally.
-          sed -i -E "s|(img\\.shields\\.io/badge/pypi-)[^-]+(-1A1613)|\\1${VER}\\2|"            profile/README.md
-          sed -i -E "s|(img\\.shields\\.io/badge/stars-)[^-]+(-1A1613)|\\1${STARS}\\2|"        profile/README.md
+          # Targets only the value segment between the dashes in
+          # `img.shields.io/badge/<label>-<value>-<color>` so colors and
+          # labels stay untouched.
+          sed -i -E "s|(img\\.shields\\.io/badge/pypi-)[^-]+(-1F242B)|\\1${VER}\\2|" profile/README.md
 
       - name: Commit if changed
         run: |
@@ -71,5 +58,5 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/README.md
-          git commit -m "chore(badges): refresh values (pypi=${{ steps.fetch.outputs.ver }}, stars=${{ steps.fetch.outputs.stars }})"
+          git commit -m "chore(badges): refresh values (pypi=${{ steps.fetch.outputs.ver }})"
           git push
