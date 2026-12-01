@@ -39,7 +39,7 @@ A CV builder in the browser. Reads a JSON Resume, a LinkedIn export, a PDF, or p
 
 ### [Patefona](https://patefona.com) &nbsp;·&nbsp; non-commercial broadcast
 
-A 24/7 radio and 1948-style TV station built from public-domain shellac records and early films. Runs on a deterministic broadcast clock with clean and 1926 valve signal paths, direct DRM-free streams, and an MCP server at `patefona.com/mcp`. No ads, no sign-up.
+A 24/7 radio and 1948-style TV station built from public-domain and openly licensed recordings and early films. Runs on a deterministic broadcast clock with clean and 1926 valve signal paths, direct DRM-free streams, and an MCP server at `patefona.com/mcp`. No ads, no sign-up.
 
 → [`patefona.com`](https://patefona.com)
 
