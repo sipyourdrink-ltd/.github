@@ -31,11 +31,17 @@ Around it, also public:
 
 ### [regularcv](https://github.com/sipyourdrink-ltd/regularcv) &nbsp;·&nbsp; open source
 
-A CV builder in the browser. Reads a JSON Resume, a LinkedIn export, a PDF, or plain text locally in your browser, lays the CV out in one of 69 designs, and hands you a single HTML file that works offline. Apache-2.0.
+A CV builder in the browser. Reads a JSON Resume, a LinkedIn export, a PDF, or plain text locally in your browser, lays the CV out in one of 74 designs, and hands you a single HTML file that works offline. Apache-2.0.
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-1F242B?labelColor=F5F7F9)](https://github.com/sipyourdrink-ltd/regularcv/blob/main/LICENSE)
 
 → [`regularcv.com`](https://regularcv.com)
+
+### [Patefona](https://patefona.com) &nbsp;·&nbsp; non-commercial broadcast
+
+A 24/7 radio and 1948-style TV station built from public-domain shellac records and early films. Runs on a deterministic broadcast clock with clean and 1926 valve signal paths, direct DRM-free streams, and an MCP server at `patefona.com/mcp`. No ads, no sign-up.
+
+→ [`patefona.com`](https://patefona.com)
 
 ## Also open source
 
