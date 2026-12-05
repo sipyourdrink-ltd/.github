@@ -15,7 +15,7 @@ A studio of one. Software that respects your time and your attention.
 The open-source governance layer for AI agents. Policy as code, one isolated git worktree per coding task, and no model in the coordination loop, so a plan replays to the same task graph and every step leaves an offline-verifiable record. CLI agent adapters, quality gates, and MCP server mode included. Apache-2.0.
 
 <!-- badges:start (auto-refreshed daily by .github/workflows/refresh-badges.yml — do not hand-edit the values) -->
-[![PyPI](https://img.shields.io/badge/pypi-4.0.3-1F242B?labelColor=F5F7F9)](https://pypi.org/project/bernstein/)
+[![PyPI](https://img.shields.io/badge/pypi-4.0.4-1F242B?labelColor=F5F7F9)](https://pypi.org/project/bernstein/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-1F242B?labelColor=F5F7F9)](https://github.com/sipyourdrink-ltd/bernstein/blob/main/LICENSE)
 <!-- badges:end -->
 
