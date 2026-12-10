@@ -29,6 +29,12 @@ Around it, also public:
 
 **[bernstein-landing](https://github.com/sipyourdrink-ltd/bernstein-landing)** — the `bernstein.run` site, plus the machine-readable surfaces that let agents read the project without scraping HTML.
 
+### [Hireex](https://github.com/sipyourdrink-ltd/hireex) &nbsp;·&nbsp; source-available
+
+A job search workspace that runs on your computer. Compare vacancies with your profile and keep track of applications and notes. Free for job seekers under the [Hireex Job Seeker License 1.0](https://github.com/sipyourdrink-ltd/hireex/blob/main/LICENSE).
+
+→ [`hireex.ai`](https://hireex.ai/)
+
 ### [regularcv](https://github.com/sipyourdrink-ltd/regularcv) &nbsp;·&nbsp; open source
 
 A CV builder in the browser. Reads a JSON Resume, a LinkedIn export, a PDF, or plain text locally in your browser, lays the CV out in one of 74 designs, and hands you a single HTML file that works offline. Apache-2.0.
