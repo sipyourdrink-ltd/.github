@@ -12,7 +12,7 @@
 | Build a CV in my browser | [regularcv](https://regularcv.com) |
 | Compare jobs and track applications | [Hireex](https://hireex.ai/) |
 | Plan work for people and AI agents | [Yople](https://yople.org/) |
-| Set rules for coding agents | [Bernstein](https://bernstein.run) |
+| Set rules for AI agents and audit their actions | [Bernstein](https://bernstein.run) |
 | Listen to radio or watch archival TV | [Patefona](https://patefona.com) |
 
 ## Next steps
@@ -38,7 +38,7 @@
 <details>
 <summary><strong>Agent workflows, verification and developer tools</strong></summary>
 
-[Bernstein](https://github.com/sipyourdrink-ltd/bernstein) gives each coding task its own Git worktree. The coordinator replays the task graph without a model, and reviewers can verify records offline.
+[Bernstein](https://github.com/sipyourdrink-ltd/bernstein) is an open-source governance layer for AI agents. Define what agents may do, when they need approval, and what they must record. A deterministic coordinator schedules tasks without a model, and run receipts can be verified offline. In coding workflows, tasks can run in separate Git worktrees.
 
 CLI adapters, quality gates and an MCP server are included.
 
