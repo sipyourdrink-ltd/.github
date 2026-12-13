@@ -37,6 +37,12 @@ A CV builder in the browser. Reads a JSON Resume, a LinkedIn export, a PDF, or p
 
 → [`regularcv.com`](https://regularcv.com)
 
+### [Yople](https://github.com/sipyourdrink-ltd/yople) &nbsp;·&nbsp; open source
+
+A library of workflows for people and AI agents. Pick a task, try it on a fictional case, then connect teams in a graph that shows what each team owes the next and who reviews it. Apache-2.0.
+
+→ [`yople.org`](https://yople.org/) · [Build an enterprise](https://yople.org/enterprises#compose) · [API and MCP](https://yople.org/agents)
+
 ### [Patefona](https://patefona.com) &nbsp;·&nbsp; non-commercial broadcast
 
 A 24/7 radio and 1948-style TV station built from public-domain and openly licensed recordings and early films. Runs on a deterministic broadcast clock with clean and 1926 valve signal paths, direct DRM-free streams, and an MCP server at `patefona.com/mcp`. No ads, no sign-up.
