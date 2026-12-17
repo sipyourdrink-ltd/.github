@@ -3,7 +3,7 @@
   <img alt="Sip Your Drink: Quiet tools for a noisy life." src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/banner-light.svg">
 </picture>
 
-**TLDR** · Seven tools from a one-person studio. Pick a task to open the product.
+**TLDR** · Eight tools from a one-person studio. Pick a task to open the product.
 
 | I want to… | Start here |
 | --- | --- |
@@ -13,6 +13,7 @@
 | Compare jobs and track applications | [Hireex](https://hireex.ai/) |
 | Plan work for people and AI agents | [Yople](https://yople.org/) |
 | Set rules for AI agents and audit their actions | [Bernstein](https://bernstein.run) |
+| Manage infrastructure for AI agents and verify cleanup | [Roplu](https://www.roplu.com/) |
 | Listen to radio or watch archival TV | [Patefona](https://patefona.com) |
 
 ## Next steps
@@ -20,6 +21,9 @@
 - **Try Andantino** with [two fictional PDFs](https://github.com/sipyourdrink-ltd/andantino-community/tree/main/docs/examples) or [connect an AI agent](https://github.com/sipyourdrink-ltd/andantino-community/blob/main/docs/mcp.md).
 - **Try a Yople workflow** with a fictional case, then [build a team](https://yople.org/enterprises#compose) or [connect via API or MCP](https://yople.org/agents).
 - **Check a Bernstein run** with [the receipt verifier](https://mcp.bernstein.run).
+- **[Try Roplu in Claude Code](https://www.roplu.com/connect/#claude-plugin)**. With the plugin loaded, `/roplu:setup` guides installation. After a disconnect, `/roplu:recover` helps you check the original result and worker slot separately. [Claude Desktop](https://www.roplu.com/connect/#claude-desktop) can search the same catalog.
+- **[Compare 33 inventory targets](https://www.roplu.com/infrastructure/)**. See where workloads ran on live machines and where the tests simulated provider responses.
+- **[Replay a Roplu recovery drill](https://demo.roplu.com/#cloud-drill)**. Bernstein coordinated a Yople workflow across AWS, Google Cloud and Oracle Cloud. [See how the agents recovered all 22 synthetic rows](https://www.roplu.com/cloud-drill/).
 
 ⚠️ [Andantino 0.2 Preview](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.0-preview.5) requires Apple Silicon and macOS 15+. This build is signed ad hoc and lacks Apple notarization, so macOS may block it.
 
@@ -51,6 +55,7 @@ CLI adapters, quality gates and an MCP server are included.
 - [bernstein-addons](https://github.com/sipyourdrink-ltd/bernstein-addons) adds role checks, Sandcastle evidence and domain checks.
 - [bernstein-landing](https://github.com/sipyourdrink-ltd/bernstein-landing) publishes the website and machine-readable guides.
 - [Yople](https://github.com/sipyourdrink-ltd/yople) maps tasks, handoffs and reviews for people and agents. Apache-2.0.
+- [Roplu](https://github.com/sipyourdrink-ltd/roplu) is self-hosted infrastructure for AI agents. It runs Node.js tests in Docker. In the experimental cloud drill, Roplu provisioned a VM for each stage, ran Qwen on its CPU and verified the VM’s removal. Apache-2.0 covers the software.
 - [Segue](https://github.com/sipyourdrink-ltd/segue) saves a handoff before context compaction in Claude Code or Codex. Resume from the card in the next session.
 
 Segue estimates about one cent per Claude Code compaction using Haiku. Codex uses its own summary.
