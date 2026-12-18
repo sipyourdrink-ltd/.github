@@ -47,7 +47,7 @@
 CLI adapters, quality gates and an MCP server are included.
 
 <!-- badges:start (auto-refreshed daily by .github/workflows/refresh-badges.yml — do not hand-edit the values) -->
-[![PyPI](https://img.shields.io/badge/pypi-4.0.4-1F242B?labelColor=F5F7F9)](https://pypi.org/project/bernstein/)
+[![PyPI](https://img.shields.io/badge/pypi-4.1.0-1F242B?labelColor=F5F7F9)](https://pypi.org/project/bernstein/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-1F242B?labelColor=F5F7F9)](https://github.com/sipyourdrink-ltd/bernstein/blob/main/LICENSE)
 <!-- badges:end -->
 
