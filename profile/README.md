@@ -18,6 +18,7 @@
 
 ## Next steps
 
+- **Browse [Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines)** for tools to test software, check AI workflows or run a radio station.
 - **Try Andantino** with [two fictional PDFs](https://github.com/sipyourdrink-ltd/andantino-community/tree/main/docs/examples) or [connect an AI agent](https://github.com/sipyourdrink-ltd/andantino-community/blob/main/docs/mcp.md).
 - **Try a Yople workflow** with a fictional case, then [build a team](https://yople.org/enterprises#compose) or [connect via API or MCP](https://yople.org/agents).
 - **Check a Bernstein run** with [the receipt verifier](https://mcp.bernstein.run).
