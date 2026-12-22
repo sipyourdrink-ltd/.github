@@ -82,6 +82,29 @@ The non-commercial station offers direct DRM-free streams, 1948-style TV on a de
 
 </details>
 
+## Projects we recommend
+
+<p>
+  <a href="https://trace.agentrust-io.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-dark.svg">
+      <img alt="Sip Your Drink recommends TRACE" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-light.svg" height="20">
+    </picture>
+  </a>
+  <a href="https://agentrust-io.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-dark.svg">
+      <img alt="Sip Your Drink recommends AgenTrust" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-light.svg" height="20">
+    </picture>
+  </a>
+  <a href="https://claude.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-dark.svg">
+      <img alt="Sip Your Drink recommends Claude" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-light.svg" height="20">
+    </picture>
+  </a>
+</p>
+
 ## Studio
 
 A studio of one. Software that respects your time and your attention.
@@ -89,3 +112,4 @@ A studio of one. Software that respects your time and your attention.
 [Website](https://sipyourdrink.ltd) · [hey@sipyourdrink.ltd](mailto:hey@sipyourdrink.ltd) · [Alex Chernysh](https://alexchernysh.com)
 
 Sip Your Drink is the studio name of Alex Chernysh. It is not a registered company.
+
