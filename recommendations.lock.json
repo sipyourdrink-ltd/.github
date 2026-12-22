@@ -1,36 +1,36 @@
 {
   "repository": "sipyourdrink-ltd/design",
-  "ref": "783264509887579f1bb9c2066781811767b8250c",
+  "ref": "2c1077076b49f99725dc12b20b42d53fc8614aab",
   "files": [
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-trace-light.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-trace-light.svg",
-      "sha256": "5a7b3897cb73d8f43f4df5c14649f5161a808ded2b4450164d3197e1d84e1f42"
+      "sha256": "ee282c3540525c393fd98364a2d651c435e7feba65f777549c66fa4ed43640dd"
     },
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-trace-dark.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-trace-dark.svg",
-      "sha256": "eaeb881ebe38f5c2795592fb8a8e82b9962652b17bf2b120fcf7ac8639a1d92f"
+      "sha256": "94c5c575fe9d4cd554382dcbc0b7ea2da7efc5f42f2a9a36b713ed89c68b804b"
     },
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-agentrust-light.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-agentrust-light.svg",
-      "sha256": "a316e999b2a3ac2a58e1d53c57250e84f790f68b226f653ff7eafe7ba9999285"
+      "sha256": "2592b65980547ddade9db20bf2c6d41994c2221a6bc6b14e645e3651be6a52fd"
     },
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-agentrust-dark.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-agentrust-dark.svg",
-      "sha256": "6430b5ff6634dd6fd1646ad540219f36a2d626d7979092416e1a1c67eb0f8f7e"
+      "sha256": "7f2c9c286359fe7a287118db838161c6ddb4c936f770818d52e32e6ccfdd7292"
     },
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-claude-light.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-claude-light.svg",
-      "sha256": "052d3a37e170e5a0e2216f8fac91e386136351d63998cdedc2c194ddaed8a729"
+      "sha256": "6a6b6e1253944f6810f840e809076aeee3ee65291e79f00daa3f892efd8c45e3"
     },
     {
       "upstream": "v1/recommendations/sipyourdrink-recommends-claude-dark.svg",
       "local": "assets/brand/recommendations/sipyourdrink-recommends-claude-dark.svg",
-      "sha256": "4a0d7de1f11e72579222f0956a98a3f913880a0d78d305b336132877d866ead4"
+      "sha256": "8cc8e2d21302a39fcdbf8ca304db8a75c459e64317e8d73a68e773c1c1979d7f"
     }
   ]
 }

@@ -87,20 +87,20 @@ The non-commercial station offers direct DRM-free streams, 1948-style TV on a de
 <p>
   <a href="https://trace.agentrust-io.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-dark.svg">
-      <img alt="Sip Your Drink recommends TRACE" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-light.svg" height="20">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-dark.svg?v=editorial-2">
+      <img alt="Sip Your Drink recommends TRACE" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-trace-light.svg?v=editorial-2" height="20">
     </picture>
   </a>
   <a href="https://agentrust-io.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-dark.svg">
-      <img alt="Sip Your Drink recommends AgenTrust" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-light.svg" height="20">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-dark.svg?v=editorial-2">
+      <img alt="Sip Your Drink recommends AgenTrust" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-agentrust-light.svg?v=editorial-2" height="20">
     </picture>
   </a>
   <a href="https://claude.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-dark.svg">
-      <img alt="Sip Your Drink recommends Claude" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-light.svg" height="20">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-dark.svg?v=editorial-2">
+      <img alt="Sip Your Drink recommends Claude" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/recommendations/sipyourdrink-recommends-claude-light.svg?v=editorial-2" height="20">
     </picture>
   </a>
 </p>
