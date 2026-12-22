@@ -1,0 +1,36 @@
+{
+  "repository": "sipyourdrink-ltd/design",
+  "ref": "783264509887579f1bb9c2066781811767b8250c",
+  "files": [
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-trace-light.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-trace-light.svg",
+      "sha256": "5a7b3897cb73d8f43f4df5c14649f5161a808ded2b4450164d3197e1d84e1f42"
+    },
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-trace-dark.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-trace-dark.svg",
+      "sha256": "eaeb881ebe38f5c2795592fb8a8e82b9962652b17bf2b120fcf7ac8639a1d92f"
+    },
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-agentrust-light.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-agentrust-light.svg",
+      "sha256": "a316e999b2a3ac2a58e1d53c57250e84f790f68b226f653ff7eafe7ba9999285"
+    },
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-agentrust-dark.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-agentrust-dark.svg",
+      "sha256": "6430b5ff6634dd6fd1646ad540219f36a2d626d7979092416e1a1c67eb0f8f7e"
+    },
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-claude-light.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-claude-light.svg",
+      "sha256": "052d3a37e170e5a0e2216f8fac91e386136351d63998cdedc2c194ddaed8a729"
+    },
+    {
+      "upstream": "v1/recommendations/sipyourdrink-recommends-claude-dark.svg",
+      "local": "assets/brand/recommendations/sipyourdrink-recommends-claude-dark.svg",
+      "sha256": "4a0d7de1f11e72579222f0956a98a3f913880a0d78d305b336132877d866ead4"
+    }
+  ]
+}
