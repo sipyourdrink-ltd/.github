@@ -5,6 +5,22 @@
 
 **Tools from a one-person studio.** Choose the task you want to do.
 
+<p>
+<a href="https://getandantino.com/#quick-install"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/andantino-narrow.svg"><img alt="Andantino: Find a quote in a PDF on my Mac (preview)" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/andantino.svg" width="100%" align="top"></picture></a>
+<a href="https://glyphshift.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/glyphshift-narrow.svg"><img alt="GlyphShift: Fix text typed in the wrong layout (Mac)" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/glyphshift.svg" width="100%" align="top"></picture></a>
+<a href="https://regularcv.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/regularcv-narrow.svg"><img alt="RegularCV: Build a CV in my browser" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/regularcv.svg" width="100%" align="top"></picture></a>
+<a href="https://hireex.ai/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/hireex-narrow.svg"><img alt="Hireex: Compare jobs and track applications" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/hireex.svg" width="100%" align="top"></picture></a>
+<a href="https://yople.org/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/yople-narrow.svg"><img alt="Yople: Plan work for people and AI agents" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/yople.svg" width="100%" align="top"></picture></a>
+<a href="https://bernstein.run"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/bernstein-narrow.svg"><img alt="Bernstein: Set rules for AI agents and audit their actions" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/bernstein.svg" width="100%" align="top"></picture></a>
+<a href="https://www.roplu.com/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/roplu-narrow.svg"><img alt="Roplu: Run AI agents on my own machines" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/roplu.svg" width="100%" align="top"></picture></a>
+<a href="https://chernistry.github.io/coactivity/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/coactivity-narrow.svg"><img alt="Coactivity: Explore recurring event patterns and forecasts" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/coactivity.svg" width="100%" align="top"></picture></a>
+<a href="https://sipyourdrink-ltd.github.io/segue/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/segue-narrow.svg"><img alt="Segue: Resume a coding session after context compaction" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/segue.svg" width="100%" align="top"></picture></a>
+<a href="https://patefona.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/patefona-narrow.svg"><img alt="Patefona: Listen to radio or watch archival TV" src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/spines/patefona.svg" width="100%" align="top"></picture></a>
+</p>
+
+<details>
+<summary>The same list as text</summary>
+
 | I want to… | Start here |
 | --- | --- |
 | Find a quote in a PDF on my Mac | [Andantino](https://getandantino.com/#quick-install) · Preview |
@@ -17,6 +33,8 @@
 | Explore recurring event patterns and forecasts | [Coactivity](https://chernistry.github.io/coactivity/) |
 | Resume a coding session after context compaction | [Segue](https://sipyourdrink-ltd.github.io/segue/) |
 | Listen to radio or watch archival TV | [Patefona](https://patefona.com) |
+
+</details>
 
 ## Try a small example
 
