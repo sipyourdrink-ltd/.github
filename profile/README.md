@@ -3,7 +3,7 @@
   <img alt="Sip Your Drink: Quiet tools for a noisy life." src="https://raw.githubusercontent.com/sipyourdrink-ltd/.github/main/assets/brand/banner-light.svg">
 </picture>
 
-**TLDR** · Eight tools from a one-person studio. Pick a task to open the product.
+**Tools from a one-person studio.** Choose the task you want to do.
 
 | I want to… | Start here |
 | --- | --- |
@@ -14,19 +14,19 @@
 | Plan work for people and AI agents | [Yople](https://yople.org/) |
 | Set rules for AI agents and audit their actions | [Bernstein](https://bernstein.run) |
 | Manage infrastructure for AI agents and verify cleanup | [Roplu](https://www.roplu.com/) |
+| Explore recurring event patterns and forecasts | [Coactivity](https://github.com/chernistry/coactivity) |
+| Resume a coding session after context compaction | [Segue](https://github.com/sipyourdrink-ltd/segue) |
 | Listen to radio or watch archival TV | [Patefona](https://patefona.com) |
 
-## Next steps
+## Try a small example
 
-- **Browse [Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines)** for tools to test software, check AI workflows or run a radio station.
+- **[Analyze fictional incidents with Coactivity](https://github.com/chernistry/coactivity/blob/main/docs/event-walkthrough.md)**, then replay the report from its manifest. Patterns still need interpretation.
 - **Try Andantino** with [two fictional PDFs](https://github.com/sipyourdrink-ltd/andantino-community/tree/main/docs/examples) or [connect an AI agent](https://github.com/sipyourdrink-ltd/andantino-community/blob/main/docs/mcp.md).
 - **Try a Yople workflow** with a fictional case, then [build a team](https://yople.org/enterprises#compose) or [connect via API or MCP](https://yople.org/agents).
 - **Check a Bernstein run** with [the receipt verifier](https://mcp.bernstein.run).
-- **[Try Roplu in Claude Code](https://www.roplu.com/connect/#claude-plugin)**. With the plugin loaded, `/roplu:setup` guides installation. After a disconnect, `/roplu:recover` helps you check the original result and worker slot separately. [Claude Desktop](https://www.roplu.com/connect/#claude-desktop) can search the same catalog.
-- **[Compare 33 inventory targets](https://www.roplu.com/infrastructure/)**. See where workloads ran on live machines and where the tests simulated provider responses.
-- **[Replay a Roplu recovery drill](https://demo.roplu.com/#cloud-drill)**. Bernstein coordinated a Yople workflow across AWS, Google Cloud and Oracle Cloud. [See how the agents recovered all 22 synthetic rows](https://www.roplu.com/cloud-drill/).
+- **[Connect Roplu](https://www.roplu.com/connect/)** for setup and recovery instructions. Check [infrastructure coverage](https://www.roplu.com/infrastructure/) or explore the [experimental recovery drill](https://demo.roplu.com/#cloud-drill).
 
-⚠️ [Andantino 0.2 Preview](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.0-preview.5) requires Apple Silicon and macOS 15+. This build is signed ad hoc and lacks Apple notarization, so macOS may block it.
+**[Andantino 0.2.1 Preview](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.1)** requires Apple Silicon and macOS 15+. Gatekeeper rejected this ad hoc signed build in testing. It is not notarized, and a clean Mac launch is unverified.
 
 ## Source and documentation
 
@@ -56,10 +56,9 @@ CLI adapters, quality gates and an MCP server are included.
 - [bernstein-addons](https://github.com/sipyourdrink-ltd/bernstein-addons) adds role checks, Sandcastle evidence and domain checks.
 - [bernstein-landing](https://github.com/sipyourdrink-ltd/bernstein-landing) publishes the website and machine-readable guides.
 - [Yople](https://github.com/sipyourdrink-ltd/yople) maps tasks, handoffs and reviews for people and agents. Apache-2.0.
-- [Roplu](https://github.com/sipyourdrink-ltd/roplu) is self-hosted infrastructure for AI agents. It runs Node.js tests in Docker. In the experimental cloud drill, Roplu provisioned a VM for each stage, ran Qwen on its CPU and verified the VM’s removal. Apache-2.0 covers the software.
+- [Roplu](https://github.com/sipyourdrink-ltd/roplu) runs approved jobs on your Docker host, a trusted worker or a temporary VM. It records the result and checks cleanup separately. [Install the controller](https://github.com/sipyourdrink-ltd/roplu#install-from-pypi). Apache-2.0 covers the software.
+- [Coactivity](https://github.com/chernistry/coactivity), Alex's Python library, finds recurring patterns in event data, compares timelines and runs offline forecasts. [Install and try it](https://github.com/chernistry/coactivity#try-the-offline-event-workflow). Timing and similarity alone do not establish cause.
 - [Segue](https://github.com/sipyourdrink-ltd/segue) saves a handoff before context compaction in Claude Code or Codex. Resume from the card in the next session.
-
-Segue estimates about one cent per Claude Code compaction using Haiku. Codex uses its own summary.
 
 </details>
 
@@ -78,6 +77,7 @@ The non-commercial station offers direct DRM-free streams, 1948-style TV on a de
 - [CI](https://github.com/sipyourdrink-ltd/ci) shares GitHub Actions workflows for Node, links and workflow checks.
 - [Legal](https://github.com/sipyourdrink-ltd/legal) holds shared site notices, footer and error pages.
 - [Trace registry mirror](https://github.com/sipyourdrink-ltd/trace-registry-mirror) is a read-only copy of the AgenTrust registry.
+- [Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines) is a catalog of developer tools, AI workflows and internet radio.
 - [Organization profile](https://github.com/sipyourdrink-ltd/.github) contains this README and studio assets.
 
 </details>

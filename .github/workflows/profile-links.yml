@@ -1,0 +1,22 @@
+name: Profile links
+
+on:
+  pull_request:
+    paths: [profile/README.md, .github/workflows/profile-links.yml, .lychee.toml]
+  push:
+    branches: [main]
+    paths: [profile/README.md, .github/workflows/profile-links.yml, .lychee.toml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-links-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    uses: sipyourdrink-ltd/ci/.github/workflows/links.yml@0ff5e11e53453dcd92afc8a127ae2fb8a19efcc7 # v1.8
+    with:
+      paths: "profile/README.md"
