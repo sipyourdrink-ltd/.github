@@ -98,3 +98,6 @@ A studio of one. Software that respects your time and your attention.
 
 Sip Your Drink is the studio name of Alex Chernysh. It is not a registered company.
 
+## Reuse
+
+Original workflow code is covered by [Apache-2.0](../LICENSES/Apache-2.0.txt). Profile text, studio marks and recommendation artwork keep their separate rights; see the [scope](../LICENSE). Each linked project states its own license.
