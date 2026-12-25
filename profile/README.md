@@ -14,8 +14,8 @@
 | Plan work for people and AI agents | [Yople](https://yople.org/) |
 | Set rules for AI agents and audit their actions | [Bernstein](https://bernstein.run) |
 | Manage infrastructure for AI agents and verify cleanup | [Roplu](https://www.roplu.com/) |
-| Explore recurring event patterns and forecasts | [Coactivity](https://github.com/chernistry/coactivity) |
-| Resume a coding session after context compaction | [Segue](https://github.com/sipyourdrink-ltd/segue) |
+| Explore recurring event patterns and forecasts | [Coactivity](https://chernistry.github.io/coactivity/) |
+| Resume a coding session after context compaction | [Segue](https://sipyourdrink-ltd.github.io/segue/) |
 | Listen to radio or watch archival TV | [Patefona](https://patefona.com) |
 
 ## Try a small example
