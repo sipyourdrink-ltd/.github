@@ -65,10 +65,8 @@
 
 CLI adapters, quality gates and an MCP server are included.
 
-<!-- badges:start (auto-refreshed daily by .github/workflows/refresh-badges.yml — do not hand-edit the values) -->
-[![PyPI](https://img.shields.io/badge/pypi-4.1.3-1F242B?labelColor=F5F7F9)](https://pypi.org/project/bernstein/)
+[Bernstein on PyPI](https://pypi.org/project/bernstein/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-1F242B?labelColor=F5F7F9)](https://github.com/sipyourdrink-ltd/bernstein/blob/main/LICENSE)
-<!-- badges:end -->
 
 - [bernstein-mcp](https://github.com/sipyourdrink-ltd/bernstein-mcp) checks run receipts and hash chains without keeping session state.
 - [bernstein-addons](https://github.com/sipyourdrink-ltd/bernstein-addons) adds role checks, Sandcastle evidence and domain checks.
